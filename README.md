@@ -11,6 +11,25 @@
 
 **Sésamo Auditor** es un framework modular y extensible para auditorías de seguridad web (DAST + SAST) con **25 plugins**, autenticación automática, post-explotación y reportes profesionales en PDF, Markdown y JSON.
 
+## 🖥️ Dashboard de resultados
+
+<p align="center">
+  <img src="docs/dashboard-resumen.png" alt="Resumen del escaneo: score de riesgo, hallazgos, URLs y plugins" width="100%" />
+</p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/dashboard-hallazgos.png" alt="Tabla de hallazgos con filtros por severidad, categoría OWASP y plugin" /></td>
+    <td width="50%"><img src="docs/dashboard-detalle.png" alt="Detalle de un hallazgo con evidencia y remediación" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Hallazgos filtrables por severidad, OWASP y plugin</sub></td>
+    <td align="center"><sub>Detalle con evidencia, CWE y remediación</sub></td>
+  </tr>
+</table>
+
+<p align="center"><sub>Capturas de un escaneo real contra un sitio estático de prueba en <code>127.0.0.1</code>.</sub></p>
+
 ---
 
 ## 🚀 Características

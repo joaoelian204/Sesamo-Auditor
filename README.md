@@ -1,5 +1,14 @@
 # 🛡️ Sésamo Auditor
 
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/DAST_+_SAST-25_plugins-c0392b?style=flat-square" alt="DAST + SAST, 25 plugins" />
+  <img src="https://img.shields.io/badge/reportes-PDF_·_Markdown_·_JSON-0e639c?style=flat-square" alt="Reportes PDF, Markdown y JSON" />
+  <img src="https://img.shields.io/badge/tests-pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pruebas con pytest" />
+</p>
+
+> ⚠️ **Uso ético:** ejecútalo solo contra sistemas propios o sobre los que tengas autorización expresa para auditar.
+
 **Sésamo Auditor** es un framework modular y extensible para auditorías de seguridad web (DAST + SAST) con **25 plugins**, autenticación automática, post-explotación y reportes profesionales en PDF, Markdown y JSON.
 
 ---
